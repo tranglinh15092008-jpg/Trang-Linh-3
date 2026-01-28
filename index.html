@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thành viên lớp 12A1</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #3f51b5;
+            --secondary: #ff4081;
+            --dark: #2c3e50;
+            --light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f4f6fb, #e0e7ff);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        /* ===== MENU ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 26px;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: #ff4081;
+            left: 0;
+            bottom: -6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* ===== TITLE ===== */
+        h1 {
+            text-align: center;
+            margin: 45px 0 35px;
+            font-size: 3em;
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary);
+        }
+
+        /* ===== MEMBER GRID ===== */
+        .member-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+            padding-bottom: 50px;
+        }
+
+        .member-card {
+            background: white;
+            width: 280px;
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .member-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .member-card img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid var(--primary);
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .member-card h2 {
+            color: var(--primary);
+            font-size: 1.3em;
+            margin: 8px 0;
+        }
+
+        .member-card h3 {
+            font-size: 1em;
+            font-style: italic;
+            color: #555;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #3f51b5);
+            color: white;
+            padding: 60px 20px 40px;
+            margin-top: 40px;
+        }
+
+        footer h2 {
+            color: #ff80ab;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        footer a {
+            color: #ffd1e8;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+        .btn-blue {
+            background: linear-gradient(45deg, #3f51b5, #64b5f6);
+        }
+
+        .btn-pink {
+            background: linear-gradient(45deg, #ff4081, #ff8a80);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+        }
+        .navigation {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 0 15px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <div class="logo">12A1</div>
+        <nav>
+            <a href="index.html">Giới thiệu lớp</a>
+            <a href="#">Thành viên</a>
+            <a href="Trang hoạt động lớp 1.html">Hoạt động</a>
+            <a href="#lienhe">Liên hệ</a>
+        </nav>
+    </header>
+
+    <!-- TITLE -->
+    <h1>DANH SÁCH THÀNH VIÊN LỚP 12A1</h1>
+
+    <!-- MEMBERS -->
+    <div class="member-grid">
+
+        <div class="member-card">
+            <img src="Hạ Vy.jpg">
+            <h2>Bùi Đặng Hạ Vy</h2>
+            <h3>Lớp trưởng – Bí thư chi đoàn 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Trang Linh.jpg">
+            <h2>Đinh Ngọc Trang Linh</h2>
+            <h3>Lớp phó học tập lớp 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Ánh Trúc.jpg">
+            <h2>Ứng Thị Ánh Trúc</h2>
+            <h3>Phó bí thư chi đoàn lớp 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Ngọc Trâm.jpg">
+            <h2>Đỗ Thị Ngọc Trâm</h2>
+            <h3>Ủy viên chi đoàn lớp 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Thế Duy.jpg">
+            <h2> Bùi Thế Duy</h2>
+            <h3>Tổ trưởng tổ 2 lớp 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Trí Dũng.jpg">
+            <h2>Trần Trí Dũng</h2>
+            <h3>Tổ trưởng tổ 3 lớp 12A1</h3>
+        </div>
+
+        <div class="member-card">
+            <img src="Như Phúc.jpg">
+            <h2>Trần Thị Như Phúc</h2>
+            <h3>Tổ trưởng tổ 4 lớp 12A1</h3>
+        </div>
+
+    </div>
+    <div class="navigation">
+        <a href="index.html" class="btn btn-blue">Trang giới thiệu</a>
+        <a href="Trang hoạt động lớp 1.html" class="btn btn-pink">Trang hoạt động</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="lienhe">
+        <h2>📌 Thông tin liên hệ</h2>
+
+        <p><strong>📧 Email:</strong>
+            <a href="mailto:tranglinh15092008@gmail.com">
+                tranglinh15092008@gmail.com
+            </a>
+        </p>
+
+        <p><strong>📘 Facebook:</strong>
+            <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">
+                Pé Linh
+            </a>
+        </p>
+
+        <p><strong>📸 Tik Tok:</strong>
+            <a href="https://www.tiktok.com/@user4k5jo5j89q?_r=1&_t=ZS-92Fv4Y6YJPh" target="_blank">
+                @pelinh_12a1
+            </a>
+        </p>
+
+        <p class="copyright">
+            © 2025 Lớp 12A1 | Đoàn Kết - Tự Tin - Tỏa Sáng 💙
+        </p>
+    </footer>
+
+</body>
+</html>
